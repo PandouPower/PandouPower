@@ -22,12 +22,7 @@
 
 ## 参与作品
 
-海外漫剧（2026.09 – 2026.11，ShortMax / TikTok / YouTube 等全平台累计播放 2 亿+）：
-
-- [They Called Me a Homewrecker—Now They Live to Regret It](https://www.shortflix.net/videos/they-called-me-a-homewreckernow-they-live-to-regret-it)
-- Dump the Heir, Marry the Top Don
-- He Used My Yacht to Spoil His Girl
-- Poder da Palavra
+- [They Called Me a Homewrecker—Now They Live to Regret It](https://www.shortflix.net/videos/they-called-me-a-homewreckernow-they-live-to-regret-it) —— 海外漫剧，2026.09 – 2026.11 在 ShortMax / TikTok / YouTube 等全平台累计播放 2 亿+
 
 ## 正在做
 
