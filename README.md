@@ -38,22 +38,6 @@
 </tr>
 </table>
 
-<table aria-label="GitHub activity">
-  <tr>
-    <td width="50%">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PandouPower&amp;theme=tokyonight" alt="PandouPower's GitHub stats" />
-    </td>
-    <td width="50%">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PandouPower&amp;theme=tokyonight" alt="PandouPower's top languages by repository count" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PandouPower&amp;theme=tokyonight" alt="PandouPower's GitHub contribution activity" />
-    </td>
-  </tr>
-</table>
-
 <p align="center">
   <a href="mailto:pandou41@gmail.com"><img src="https://img.shields.io/badge/Email-pandou41@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
