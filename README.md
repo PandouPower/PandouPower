@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&weight=700&size=17&color=0078D7&center=true&pause=100000&lines=Hi,+I'm+Jiale+Dou.+AI+Application+Developer" alt="Hi"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&weight=700&size=17&color=0078D7&center=true&pause=100000&width=520&lines=Hi,+I'm+pandou.+AI+Application+Developer" alt="Hi"/>
   <p>
     <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28px" height="28px"/>
     <strong>Currently building an LLM privacy gateway and open to FDE / AI application internships.</strong>
@@ -16,7 +16,7 @@
 
 #### 💼 Experience
 <p>
-<strong>杭州云映视界科技有限公司</strong> -- <code>AIGC Producer · workflow skills &amp; prompt automation</code> -- <code>2026.8 to 11.</code><br/>
+<strong>杭州云映视界科技有限公司</strong> -- <code>AIGC Producer</code> -- <code>2026.8 to 11.</code><br/>
 </p>
 
 #### 🛠️ Toolbox
@@ -28,11 +28,9 @@
 <td valign="top" width="48%">
 
 #### 🚀 Projects
-<p>
-<strong>pii-gateway</strong> -- <code>OpenAI-compatible gateway that masks PII before LLM requests and restores it in responses.</code><br/>
-<strong>pii-bench</strong> -- <code>Reproducible Chinese PII masking benchmark.</code><br/>
-<strong><a href="https://github.com/PandouPower/feishu-bitable-mcp">feishu-bitable-mcp</a></strong> -- <code>MCP server for Feishu Bitable tables, fields and records.</code><br/>
-</p>
+- **pii-gateway** — LLM privacy gateway: mask PII before requests, restore in responses
+- **pii-bench** — reproducible Chinese PII masking benchmark
+- **[feishu-bitable-mcp](https://github.com/PandouPower/feishu-bitable-mcp)** — MCP server for Feishu Bitable
 
 </td>
 </tr>
