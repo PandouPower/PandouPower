@@ -6,7 +6,7 @@
   </p>
   <p>
     <code>🎓 Baoding University · Artificial Intelligence · Class of 2027</code>
-    <code>📍 Hangzhou / Baoding, China</code>
+    <code>📍 Beijing / Hangzhou, China</code>
   </p>
 </div>
 
