@@ -28,8 +28,8 @@
 <td valign="top" width="48%">
 
 #### 🚀 Projects
-- **pii-gateway** — LLM privacy gateway: mask PII before requests, restore in responses
-- **pii-bench** — reproducible Chinese PII masking benchmark
+- **[pii-gateway](https://github.com/PandouPower/pii-gateway)** — LLM privacy gateway: mask PII before requests, restore in responses
+- **[pii-bench](https://github.com/PandouPower/pii-bench)** — reproducible Chinese PII masking benchmark
 - **[feishu-bitable-mcp](https://github.com/PandouPower/feishu-bitable-mcp)** — MCP server for Feishu Bitable
 
 </td>
